@@ -5,3 +5,7 @@
 ###  João P. Costa
 
 #### Estudante de ciência da computação e técnico e sistemas elétricos, atualmente trabalho autonomamente com desenvolvimento de software com os meu colegas de faculdade, Especialista em python , realizei projetos científicos com a utilização de jupyter notebook com objetivo de modelar sistemas físicos Tia ;32209452
+
+### Luiz H.B. Pasquinelli
+
+#### Estudante de Ciência da Computação do quarto período, em busca de um estágio em desenvolvimento de software, experiência com as linguagem de programação Python, C, Java e JavaScript, além de sistemas Linux TIA: 32224419
