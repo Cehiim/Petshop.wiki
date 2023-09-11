@@ -11,3 +11,5 @@
 ### Luiz H.B. Pasquinelli
 
 #### Estudante de Ciência da Computação do quarto período, em busca de um estágio em desenvolvimento de software, experiência com as linguagem de programação Python, C, Java e JavaScript, além de sistemas Linux TIA: 32224419
+
+#### contato: luizhbp25@gmail.com
