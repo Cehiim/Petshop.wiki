@@ -15,3 +15,5 @@ Contato: luizhbp25@gmail.com
 
 ## Cesar H. Imai
 Estudante de Ciência da Computação cursando o segundo ano na Universidade Presbiteriana Mackenzie. Interesse na área de banco de dados e desenvolvimento de software. Experiência com Python, Java, C e SQL e Linux.
+TIA: 32255659
+Contato: cesar.imai36@gmail.com
