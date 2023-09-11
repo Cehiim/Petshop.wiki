@@ -1,5 +1,5 @@
 # Projeto de Sofware Pet Shop
-Nosso projeto visa criar um software para um pet shop que permita os clientes buscarem, gerenciarem e reservarem produtos e serviços voltados para o seu querido pet, permitindo assim aos clientes controle máximo dos itens mais importantes para o seu bichinho assim como facilitar as operações internas para os funcionários do Pet Shop incluindo estoque, entrega e atendimento ao cliente. Consideramos que os atores que farão uso do sistema são: cliente, funcionário, fornecimento e instituição financeira.
+Nosso projeto tem o objetivo de fornecer um software para um pet shop que permite os clientes buscarem produtos e serviços voltados para o seu animal de estimação diretamente de suas casas. Dessa forma seus clientes não precisam se preocupar em ir até as unidades físicas para procurar por mantimentos e cuidados para o seu querido pet, além de também evitar frustrações com fila ou quaisquer confusões. O sistema possui um suporte prático voltado para o cliente, incluindo um gerenciamento completo de pedidos, catálogo de produtos e agendamento de serviços. Para realizar as operações o modelo de casos de uso precisa entrar em contato com outros modelos ligados ao registro financeiro, o agendamento de serviços e o fornecimento de produtos.
 
 # Integrantes
 
