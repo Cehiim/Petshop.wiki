@@ -4,9 +4,14 @@ Nosso projeto visa criar um software para um pet shop que permita os clientes bu
 # Integrantes
 
 ## João P. Costa
-Estudante de ciência da computação e técnico e sistemas elétricos, atualmente trabalho autonomamente com desenvolvimento de software com os meu colegas de faculdade, Especialista em python , realizei projetos científicos com a utilização de jupyter notebook com objetivo de modelar sistemas físicos Tia ;32209452
-### contato : joaopedrosouzagg27@gmail.com
+Estudante de ciência da computação e técnico e sistemas elétricos, atualmente trabalho autonomamente com desenvolvimento de software com os meu colegas de faculdade, Especialista em python , realizei projetos científicos com a utilização de jupyter notebook com objetivo de modelar sistemas físicos.
+TIA: 32209452
+Contato: joaopedrosouzagg27@gmail.com
 
 ## Luiz H.B. Pasquinelli
-Estudante de Ciência da Computação do quarto período, em busca de um estágio em desenvolvimento de software, experiência com as linguagem de programação Python, C, Java e JavaScript, além de sistemas Linux TIA: 32224419
-### contato: luizhbp25@gmail.com
+Estudante de Ciência da Computação do quarto período, em busca de um estágio em desenvolvimento de software, experiência com as linguagem de programação Python, C, Java e JavaScript, além de sistemas Linux.
+TIA: 32224419
+Contato: luizhbp25@gmail.com
+
+## Cesar H. Imai
+Estudante de Ciência da Computação cursando o segundo ano na Universidade Presbiteriana Mackenzie. Interesse na área de banco de dados e desenvolvimento de software. Experiência com Python, Java, C e SQL e Linux.
