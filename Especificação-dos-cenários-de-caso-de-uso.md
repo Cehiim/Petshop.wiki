@@ -4,11 +4,11 @@
 
 ### Sumario : 
 
-### Cliente cancela o pedido de  de um ou mais produtos que ele tenha feito 
+ Cliente cancela o pedido de  de um ou mais produtos que ele tenha feito 
 
 ### Ator primário :
 
-###cliente
+cliente
 
 ### Pré-condições:
 
