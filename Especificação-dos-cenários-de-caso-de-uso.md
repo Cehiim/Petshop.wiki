@@ -8,7 +8,7 @@
 
 ### Complexidade :
 
-### Regras do negocio 
+### Regras do negocio :
 
 ### Ator primário :
 
