@@ -1,17 +1,16 @@
+# Caso de uso - cancela pedido
+
 ### João Pedro de Souza Costa Ferreira - 32209452
 
+## Sumario : 
 
-#### Caso de uso - cancela pedido
+### Cliente cancela o pedido de  de um ou mais produtos que ele tenha feito 
 
-#### Sumario : 
+## Ator primário :
 
-##### Cliente cancela o pedido de  de um ou mais produtos que ele tenha feito 
+### cliente
 
-#### Ator primário :
-
-cliente
-
-Pré-condições:
+## Pré-condições:
 
 Cliente precisa ter feito pedido de um ou mais produtos
 
