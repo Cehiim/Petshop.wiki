@@ -16,11 +16,11 @@ Cliente precisa ter feito pedido de um ou mais produtos
 
 Cliente precisa ter cadastro
 
-Fluxo principal :
+### Fluxo principal :
 
 Cliente solicita o cancelamento do pedido, o sistema busca o pedido do cliente, sistema confirma o cancelamento, instituição financeira devolve o dinheiro
 
-Fluxo Alternativo: 
+### Fluxo Alternativo: 
 
 Erro, não sendo possível cancelar o pedido 
 
