@@ -6,6 +6,8 @@
 
  Cliente cancela o pedido de  de um ou mais produtos que ele tenha feito 
 
+### Complexidade :
+
 ### Ator primário :
 
 cliente
@@ -15,6 +17,12 @@ cliente
 Cliente precisa ter feito pedido de um ou mais produtos
 
 Cliente precisa ter cadastro
+
+### Pós Condições :
+
+### pontos de inclusão :
+
+### pontos de extensão :
 
 ### Fluxo principal :
 
