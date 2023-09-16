@@ -8,6 +8,8 @@
 
 ### Complexidade :
 
+### Regras do negocio 
+
 ### Ator primário :
 
 cliente
