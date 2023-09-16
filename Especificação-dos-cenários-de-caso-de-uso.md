@@ -2,14 +2,15 @@
 
 ### João Pedro de Souza Costa Ferreira - 32209452
 
-## Sumario : 
+### Sumario : 
 
 ### Cliente cancela o pedido de  de um ou mais produtos que ele tenha feito 
 
-## Ator primário :
-### cliente
+### Ator primário :
 
-## Pré-condições:
+###cliente
+
+### Pré-condições:
 
 Cliente precisa ter feito pedido de um ou mais produtos
 
