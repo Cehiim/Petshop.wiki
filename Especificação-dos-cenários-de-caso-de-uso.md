@@ -37,8 +37,8 @@ Erro, não sendo possível cancelar o pedido
 a. cancelar o pedido original
 
 b. não cancelar o pedido original
- 
 
+### Regras de Negócio Casos de Uso
 
 
 
