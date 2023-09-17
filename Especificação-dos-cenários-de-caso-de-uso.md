@@ -1,5 +1,5 @@
 # Caso de uso - Busca serviço
-[Template de Caso de USo.pdf](https://github.com/Cehiim/Petshop/files/12643632/Template.de.Caso.de.USo.pdf)
+[Acesse aqui](https://github.com/Cehiim/Petshop/blob/main/Template%20de%20Caso%20de%20USo.pdf)
 
 # Caso de uso - cancela pedido
 
