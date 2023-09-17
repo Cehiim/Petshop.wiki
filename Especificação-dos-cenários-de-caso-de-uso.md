@@ -1,3 +1,6 @@
+# Caso de uso - Busca serviço
+[Template de Caso de USo.pdf](https://github.com/Cehiim/Petshop/files/12643632/Template.de.Caso.de.USo.pdf)
+
 # Caso de uso - cancela pedido
 
 ### João Pedro de Souza Costa Ferreira - 32209452
