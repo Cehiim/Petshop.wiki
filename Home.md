@@ -15,7 +15,7 @@ Estudante de Ciência da Computação do quarto período, em busca de um estági
 
 TIA: 32224419
 
-Contato: luizhbp25@gmail.com
+Contato: luizhbp25@gmail.com, www.linkedin.com/in/luizhbpasquinelli
 
 ## Cesar H. Imai
 Estudante de Ciência da Computação cursando o segundo ano na Universidade Presbiteriana Mackenzie. Interesse na área de banco de dados e desenvolvimento de software. Experiência com Python, Java, C, SQL e Linux.
