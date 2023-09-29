@@ -8,7 +8,7 @@
 
 # Configura conta
 
-[Acesse aqui](https://github.com/Cehiim/Petshop/blob/c89644baa8d3612fa47648e45239b5685df3da08/UC007%20-%20Configura%20Conta.pdf)
+[Acesse aqui](https://github.com/Cehiim/Petshop/blob/9492350dd9c47e856f464a2ad78fc19d1aafcdca/UC007%20-%20Configurar%20Conta.pdf)
 
 
 
