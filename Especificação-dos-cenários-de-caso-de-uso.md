@@ -4,7 +4,7 @@
 
 # Realiza pedido
 
-[Acesse aqui](https://github.com/Cehiim/Petshop/blob/516d5b27b07d2d3b57729fb3640914da1ebf6537/UC002%20-%20Realiza%20Pedido.pdf)
+[Acesse aqui](https://github.com/Cehiim/Petshop/blob/f6b32d8f74e34aa526a64ca4b9fc707ffe712863/UC002%20-%20Realiza%20Pedido.pdf)
 
 # Cancela pedido
 
