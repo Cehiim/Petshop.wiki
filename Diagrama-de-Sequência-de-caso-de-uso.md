@@ -4,4 +4,5 @@
 
 # Cancela pedido
 
+![diagrama de sequencia drawio](https://github.com/Cehiim/Petshop/assets/72163013/b0f40cdf-2ba2-481c-b037-e72705aa94fc)
 
