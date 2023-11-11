@@ -1,4 +1,5 @@
 # Agenda serviço
+![DiagramaProjeto drawio](https://github.com/Cehiim/Petshop/assets/116912049/096cf220-6cd2-4f1f-bb4b-5cd739b925dc)
 
 # Realiza pedido
 ![Diagrama de classes- Realiza Pedido](https://github.com/Cehiim/Petshop/assets/144058147/d9f896ae-1855-41c8-b919-42e900e5e514)
