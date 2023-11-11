@@ -2,7 +2,8 @@
 ![DiagramaSequencialComplementado drawio](https://github.com/Cehiim/Petshop/assets/116912049/24430b8a-ac31-4ede-bbc4-dd7a27d724de)
 
 # Realiza pedido
-![Diagrama de Sequencia Detalhado](https://github.com/Cehiim/Petshop/assets/144058147/b465a8d2-dea9-4dc5-a429-2cda94725229)
+
+![Diagrama de Sequencia Detalhado - Realiza Pedido](https://github.com/Cehiim/Petshop/assets/144058147/07979ece-210f-4407-8671-dc76e6e996ad)
 
 # Cancela pedido
 
