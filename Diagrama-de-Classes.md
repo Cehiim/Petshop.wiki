@@ -1,1 +1,2 @@
-![Diagrama de classes drawio (1)](https://github.com/Cehiim/Petshop/assets/116912049/ecf4c626-f515-4b57-96e0-d7e5b89aeef8)
+
+![Diagrama de classesV3 drawio](https://github.com/Cehiim/Petshop/assets/116912049/cb1c0e7e-fdc8-4a9b-9a35-180ea709429a)
