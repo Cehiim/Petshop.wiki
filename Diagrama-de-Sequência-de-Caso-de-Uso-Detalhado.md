@@ -3,8 +3,7 @@
 
 # Realiza pedido
 
-![Diagrama de Sequencia Detalhado](https://github.com/Cehiim/Petshop/assets/144058147/28772032-5406-4297-b83c-f9b2b5f168d6)
-
+![Diagrama de Sequencia Detalhado](https://github.com/Cehiim/Petshop/assets/144058147/b998ecef-e912-468e-b117-3c8f60c4bc3b)
 
 # Cancela pedido
 
