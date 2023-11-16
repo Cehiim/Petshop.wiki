@@ -1,5 +1,5 @@
 # Agenda serviço
-![DiagramaSequencialComplementado drawio](https://github.com/Cehiim/Petshop/assets/116912049/24430b8a-ac31-4ede-bbc4-dd7a27d724de)
+![DiagramaSequencial drawio](https://github.com/Cehiim/Petshop/assets/116912049/4f2fd30f-21fc-441c-8f9c-d0255115a4b0)
 
 # Realiza pedido
 
