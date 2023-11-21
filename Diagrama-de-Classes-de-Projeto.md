@@ -1,5 +1,5 @@
 # Diagrama de Classe de Projeto
-![image](https://github.com/Cehiim/Petshop/assets/144058147/2fa6efb4-c1f0-4cbc-ba68-9b400dada488)
+![image](https://github.com/Cehiim/Petshop/assets/144058147/e368c8c8-91ae-46f4-ac7d-d36f355effa7)
 
 # Agenda serviço
 ![DiagramaProjeto drawio](https://github.com/Cehiim/Petshop/assets/116912049/096cf220-6cd2-4f1f-bb4b-5cd739b925dc)
